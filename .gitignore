@@ -1,0 +1,9 @@
+# Stata datasets & temporary outputs
+*.dta
+*.log
+*.smcl
+*.gph
+
+# System files
+.DS_Store
+Thumbs.db
