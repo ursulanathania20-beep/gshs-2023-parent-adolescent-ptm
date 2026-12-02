@@ -78,14 +78,14 @@ The raw **2023 Global School-based Student Health Survey (GSHS) Indonesia** data
 
 ## Repository Contents
 
-This repository is intended to contain the following materials:
-
-- Stata do-files for data preparation and statistical analysis.
-- Documentation of variable definitions and coding procedures.
-- Documentation of data access requirements.
-- Documentation of statistical methods and analytical procedures.
-
-The repository structure will be updated as research scripts and documentation are organized.
+```text
+├── data/
+│   └── .gitkeep                    # Directory for authorized GSHS 2023 .dta file (ignored by Git)
+├── scripts/
+│   └── analisis_gshs_2023.do       # Stata do-file for data cleaning, svyset, and statistical analyses
+├── .gitignore                      # Excludes raw/processed .dta datasets and Stata log files
+└── README.md                       # Study overview, methodology, and data access documentation
+```
 
 ## Contact
 
